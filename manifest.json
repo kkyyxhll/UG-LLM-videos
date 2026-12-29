@@ -1,0 +1,60 @@
+{
+  "code": "https://github.com/kkyyxhll/UG-LLM/tree/66bdda17abc79b1c41000fdf0ff03491df5d0503",
+  "usage": "仅限项目内部提取验证，训练与转载授权未核实。",
+  "videos": [
+    {
+      "id": "UG000002",
+      "title": "底壁铣",
+      "file": "inputs/UG000002.mp4",
+      "source": "https://www.bilibili.com/video/BV1vK4y1V7EX?p=16",
+      "part": 16,
+      "bytes": 13195423,
+      "sha256": "17556551ca3b556a7c72a4dad708deda1749c8cbba323221b0ce324605f8cf7b"
+    },
+    {
+      "id": "UG000003",
+      "title": "插铣",
+      "file": "inputs/UG000003.mp4",
+      "source": "https://www.bilibili.com/video/BV1vK4y1V7EX?p=24",
+      "part": 24,
+      "bytes": 29749140,
+      "sha256": "de5553b6fd8cdb984102cf90c86adf25b8596c3e1828b5bc219c2f338dba7c5f"
+    },
+    {
+      "id": "UG000005",
+      "title": "深度拐角加工",
+      "file": "inputs/UG000005.mp4",
+      "source": "https://www.bilibili.com/video/BV1vK4y1V7EX?p=27",
+      "part": 27,
+      "bytes": 22731027,
+      "sha256": "2a8e3d2d90b5b4f3951a7b31c71886f53f6f1399e3b7df6950a221d219ac3ef0"
+    },
+    {
+      "id": "UG000006",
+      "title": "拐角粗加工 剩余铣",
+      "file": "inputs/UG000006.mp4",
+      "source": "https://www.bilibili.com/video/BV1vK4y1V7EX?p=25",
+      "part": 25,
+      "bytes": 35090377,
+      "sha256": "5936e7056995649b5f6679f15dba385a37817c455a7be8cca22722ae08296c1e"
+    },
+    {
+      "id": "UG000008",
+      "title": "型腔铣 二",
+      "file": "inputs/UG000008.mp4",
+      "source": "https://www.bilibili.com/video/BV1vK4y1V7EX?p=22",
+      "part": 22,
+      "bytes": 62131368,
+      "sha256": "233c568fa3bada2a9bc9b5de251185b94c459b17a780b798b12f336ff57d5eab"
+    },
+    {
+      "id": "UG000009",
+      "title": "处径螺纹铣",
+      "file": "inputs/UG000009.mp4",
+      "source": "https://www.bilibili.com/video/BV1vK4y1V7EX?p=47",
+      "part": 47,
+      "bytes": 22510113,
+      "sha256": "692566382fb0fa7019b481f18a452aed355e64fd627e3a5cdb013d0d5c985525"
+    }
+  ]
+}

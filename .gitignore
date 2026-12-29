@@ -1,0 +1,12 @@
+*
+!.gitignore
+!README.md
+!manifest.json
+!SHA256SUMS
+!inputs/
+!inputs/UG000002.mp4
+!inputs/UG000003.mp4
+!inputs/UG000005.mp4
+!inputs/UG000006.mp4
+!inputs/UG000008.mp4
+!inputs/UG000009.mp4
